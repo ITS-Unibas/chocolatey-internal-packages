@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>unibas-claude</id>
+    <version>6.28899.10</version>
+    <packageSourceUrl>https://github.com/ITS-Unibas-Choco/packages-manual/tree/main/unibas-claude</packageSourceUrl>
+    <owners>University of Basel</owners>
+    <title>Claude Desktop</title>
+    <authors>Anthropic</authors>
+    <projectUrl>https://claude.ai/download</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/targed/chocolatey-projects@main/Claude/logo.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/targed/chocolatey-projects/tree/main/claude</projectSourceUrl>
+    <summary>Anthropic's Claude Desktop Application</summary>
+    <description>
+Your AI partner on desktop. Fast, focused, and designed for deep work. Talk to Claude, anywhere you go.
+
+Claude is a desktop application that helps you focus on your work. It's designed to be fast, focused, and to help you get more done.
+
+Claude is built on top of the latest AI models from Anthropic, including access to Anthropic's newest and smartest model.
+
+Do more on your PC with Claude:
+
+- Instant answers—Use the [Control + Alt + Space] keyboard shortcut for faster access to Claude
+- Stay productive—Keep Claude easily accessible next to your open apps with the companion window
+- Upload files and photos—Summarize and analyze multiple documents
+</description>
+    <releaseNotes>https://docs.anthropic.com/en/release-notes/overview</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
