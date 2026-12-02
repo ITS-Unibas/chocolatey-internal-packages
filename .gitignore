@@ -1,3 +1,4 @@
 *.nupkg
 *.exe
 *.msi
+*.msix
