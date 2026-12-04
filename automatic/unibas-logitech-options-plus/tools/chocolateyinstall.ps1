@@ -4,7 +4,7 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $LogPath = "$env:temp\"
 
 $url = 'https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer.exe'
-$checksum = 'ebdc8c4d9647a9d17652d2129563c4251d8c74adeee5d3dedca4551633437f7a'
+$checksum = '76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9'
 $checksumType = 'sha256'
 $packageArgs = @{
   packageName    = $packageName

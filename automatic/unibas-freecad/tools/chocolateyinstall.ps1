@@ -7,10 +7,10 @@ $packageArgs = @{
   packageName    = $packageName
   unzipLocation  = $toolsDir
   fileType       = 'EXE'
-  url64            = 'https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Windows-x86_64-py311-installer.exe'
+  url64            = 'https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe'
   silentArgs     = '/S'
   softwareName   = 'FreeCAD*'
-  checksum64       = '845f7101d33faf257a82a0cadc5f4f3804441f46ee493eb32b92fcf9c7147a24'
+  checksum64       = 'c5d515f2c1266c986f0f4cb319ae6e6ace7ce83c4fd9d1fd5db3d5d41daecd0b'
   checksumType   = 'sha256'
   validExitCodes = @(0) 
 }
