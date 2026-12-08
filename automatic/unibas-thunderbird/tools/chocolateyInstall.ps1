@@ -10,9 +10,9 @@ $packageArgs = @{
   fileType = 'exe'
   softwareName = "$softwareName*"
 
-  Checksum       = '1b2999ed2f118c187e542387dd7670803ff5daf09c8b9d27a9aea999b6e6fdc6'
+  Checksum       = 'ac273a2a27882c42ab1692620fd975c4544c3d5184a0ff838961bd4b7f72b70f'
   ChecksumType = 'sha256'
-  Url = 'https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/153.8.0esr/win64/en-US/Thunderbird%20Setup%20153.8.0esr.exe'
+  Url = 'https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/153.9.0esr/win64/en-US/Thunderbird%20Setup%20153.9.0esr.exe'
   silentArgs     = '-ms'
   validExitCodes = @(0)
 }
