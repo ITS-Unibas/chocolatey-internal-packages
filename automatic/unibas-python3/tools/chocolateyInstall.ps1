@@ -6,9 +6,9 @@ $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   fileType      = 'EXE'
-  url     = 'https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe'
+  url     = 'https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe'
 
-  checksum    = '06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa'
+  checksum    = 'fe13ff24929b14629d05df373260205465162c847e940ecd00afe7a30b182403'
   checksumType= 'SHA256'
 
   silentArgs    = "/quiet"
