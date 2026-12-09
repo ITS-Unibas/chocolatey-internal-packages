@@ -6,11 +6,11 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName    = $packageName
   fileType       = 'EXE'
-  url            = 'https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_29_1.exe'
+  url            = 'https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_30.exe'
   silentArgs     = "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
   validExitCodes = @(0, 3010, 1641)
   softwareName   = 'unibas-advanced-renamer*'
-  checksum       = '7554fd5ff3a0918341600071c1ceb2541bbb1f37e665bf52a9f025977323c06d'
+  checksum       = '1f53cc35203990aa3bd8fdce5bb97f91b2308b5a12d0dc12f0ac105f2b61d1fa'
   checksumType   = 'sha256'
 }
 
