@@ -8,8 +8,8 @@ $packageArgs = @{
   fileType      = 'EXE'
   silentArgs    = '/S'
   validExitCodes= @(0)
-  url           = 'https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.2027.1.5.0.exe'
-  checksum      = '5A7B753914A356E7A36BAF4A84DF61562F36E7D080B1EA27F560C5A5118B5BB6'
+  url           = 'https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.2027.1.6.0.exe'
+  checksum      = '8AB05594CF0E17501F739F4DAAF245761D8ADD2D51C41AA13A2619C03C7B4B35'
   checksumType  = 'sha256'
 }
  
