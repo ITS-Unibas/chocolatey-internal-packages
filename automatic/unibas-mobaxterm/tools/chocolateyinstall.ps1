@@ -4,10 +4,10 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
   packageName    = 'unibas-mobaxterm'
-  url            = 'https://download.mobatek.net/2662026100713843/MobaXterm_Installer_v26.6.zip'
+  url            = 'https://download.mobatek.net/2672026112783353/MobaXterm_Installer_v26.7.zip'
   unzipLocation  = $toolsDir
   softwareName   = 'unibas-mobaxterm*'
-  checksum       = 'c4840fffebf0f722e68f9279f9c57aff8782ee5fc46f1f397fb19dbf2a58dcf1'
+  checksum       = '4e61a2b7950364fd7bc081d9838b57e820fdd5b21ad5a69ef5a1d8bb59dbabfc'
   checksumType   = 'sha256' 
 }
 
