@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop';
+﻿$ErrorActionPreference = 'Stop';
 
 $packageName = 'unibas-claude'
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
@@ -7,11 +7,11 @@ $installerPath = Join-Path $toolsDir "Claude.msix"
 $packageArgs = @{
   packageName    = $packageName
   fileType       = 'MSIX'
-  url            = 'https://downloads.claude.ai/releases/win32/x64/6.28899.6/Claude-2f5fc59b2d1c672dd9dced86720c50f48cca0cf9.msix'
+  url            = 'https://downloads.claude.ai/releases/win32/x64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix'
   silentArgs     = "-Online -PackagePath '$($installerPath)' -SkipLicense -Regions 'all'"
   validExitCodes = @(0)
   softwareName   = 'Claude*'
-  checksum       = 'd95045a5354f2058fc380b5f1400ad3b66c841692644cb4c0c70ca3d4b6ccd5a'
+  checksum       = '1c26aae7be4d923febf435c3cac2a4840eb3f76b621c547444b3496b945de6f1'
   checksumType   = 'sha256'
 }
 
