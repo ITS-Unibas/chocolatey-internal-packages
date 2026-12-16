@@ -8,8 +8,8 @@ $packageArgs = @{
   silentArgs     = '/S'
   validExitCodes = @(0, 3010, 1605, 1614, 1641)
   softwareName   = 'Zotero'
-  url64bit       = 'https://download.zotero.org/client/release/10.0.10/Zotero-10.0.10_x64_setup.exe'
-  checksum64     = 'e26f719abf1d6a2eecd37cd9dad65e42430773c28a76ebe33a1b4ca0b789471e'
+  url64bit       = 'https://download.zotero.org/client/release/10.0.11/Zotero-10.0.11_x64_setup.exe'
+  checksum64     = '177cb20f844fb76ddd7d2cf83bbd7dc9c9919eddbef49d34eddde1c1f51bb25d'
   checksumType64 = 'sha256'
 }
 
