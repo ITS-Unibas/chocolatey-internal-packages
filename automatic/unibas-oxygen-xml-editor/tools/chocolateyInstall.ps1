@@ -9,7 +9,7 @@ $packageArgs = @{
   silentArgs     = "/silent /install"
   validExitCodes = @(0)
   softwareName   = 'unibas-oxygen-xml-editor*'
-  checksum       = '6e1ee9db4f805616e0baca3f4f2a87ac348d0ab631b0a55467b3242ecee5b6c5'
+  checksum       = 'fc3bc7288fbfa6d49534c7ae72f58e6032288423cb90a13498ebdacaa0cd78f9'
   checksumType   = 'sha256'
 }
 
