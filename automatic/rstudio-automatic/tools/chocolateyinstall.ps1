@@ -7,12 +7,12 @@ $packageArgs = @{
   packageName   = $packageName
   unzipLocation = $toolsDir
   fileType      = 'EXE'
-  url           = 'https://download1.rstudio.org/electron/windows/RStudio-2026.12.0-298.exe'
+  url           = 'https://download1.rstudio.org/electron/windows/RStudio-2026.12.1-304.exe'
   silentArgs   = '/S'
   validExitCodes= @(0)
  
   softwareName  = 'rstudio*'
-  checksum      = 'b1be88ace6da502461cbd7db1c5ffb948ac43ea86d94c8455e48dbe038669581'
+  checksum      = '60c9e70f41ae48a4b40d6113d5e00e973f8292360856907840b1b926d203bd18'
   checksumType  = 'sha256'
 }
 
