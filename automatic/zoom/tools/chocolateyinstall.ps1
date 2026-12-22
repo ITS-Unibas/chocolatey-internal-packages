@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop';
 $checksum = '95479d9358760ea88fa347a65d635760a67f0ebc2625750bc9eed35a8c229b48'
-$checksum64 = '8e81e0d7dc401880c4cdfd14db8bed51308608b7aa67fa1e2ca31ccaa71cad93'
+$checksum64 = 'e12e300bce1fecab33890ecab4f9db217d5830880e93caa1cb14abc775c99326'
 
 $url = 'https://cdn.zoom.us/prod/6.6.11.23272/ZoomInstallerFull.msi'
-$url64 = 'https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.msi'
+$url64 = 'https://cdn.zoom.us/prod/7.3.0.55563/x64/ZoomInstallerFull.msi'
 
 $packageArgs = @{
   packageName    = 'zoom'
