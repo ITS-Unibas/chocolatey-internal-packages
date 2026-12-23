@@ -6,11 +6,11 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName    = $packageName
   fileType       = 'msi'
-  url            = 'https://drive.switch.ch/index.php/s/Sfb9ybAntNJsbZ4/download'
+  url            = 'https://drive.switch.ch/public.php/dav/files/93TkeX9MdwcYERa/?accept=zip'
   silentArgs     = 'MSIRESTARTMANAGERCONTROL=Disable ALLUSERS=1 REBOOT=ReallySuppress /qn'
   validExitCodes = @(0)
   softwareName   = 'SWITCHdrive*'
-  checksum       = 'b4da77d1a4c473afbed4a855b339664ec956df17420bb83d8ce878ee2841f679'
+  checksum       = '79fea08e75a59caf094d2c2f02fa91800d5c260952a01e24164f0da44a11d7c7'
   checksumType   = 'sha256'
 }
 
