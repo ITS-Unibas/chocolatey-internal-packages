@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>unibas-claude</id>
-    <version>19.56994.1</version>
+    <version>20.3155.1</version>
     <packageSourceUrl>https://github.com/ITS-Unibas-Choco/packages-manual/tree/main/unibas-claude</packageSourceUrl>
     <owners>University of Basel</owners>
     <title>Claude Desktop</title>
