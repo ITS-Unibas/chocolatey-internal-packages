@@ -7,11 +7,11 @@ $installerPath = Join-Path $toolsDir "Claude.msix"
 $packageArgs = @{
   packageName    = $packageName
   fileType       = 'MSIX'
-  url            = 'https://downloads.claude.ai/releases/win32/x64/20.10192.0/Claude-35bae62d8dfb7e99f3f7794e6d95be862c94a78d.msix'
+  url            = 'https://downloads.claude.ai/releases/win32/x64/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.msix'
   silentArgs     = "-Online -PackagePath '$($installerPath)' -SkipLicense -Regions 'all'"
   validExitCodes = @(0)
   softwareName   = 'Claude*'
-  checksum       = '5c738516098106b7ba8baac4f56582f35343ca06ea8044dbf6dff659d232b4c1'
+  checksum       = '1b29edc9c058b1694e31283b1aef43c3d00dcd07f87cfeb3c3998cc42c4d57db'
   checksumType   = 'sha256'
 }
 
