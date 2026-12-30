@@ -7,10 +7,10 @@ $packageArgs = @{
   packageName    = $packageName
   unzipLocation  = $toolsDir
   fileType       = 'EXE'
-  url64bit          = 'https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe'
+  url64bit          = 'https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-Installer.exe'
   silentArgs     = '/S'
   softwareName   = 'OBS Studio*'
-  checksum64     = '700BE33C01468C2A1E43820BBCC49BA914F570F0F82250022BB680FBA43B2A67'
+  checksum64     = 'DD4AD6C5DE5ED5ED0883D96B7EB537DAE3184B99E873C8D705895B7530D1171D'
   checksumType   = 'sha256'
   validExitCodes = @(0) 
 }
